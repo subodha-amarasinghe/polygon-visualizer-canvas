@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polygon Visualizer</title>
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Polygon Visualizer – Closest Point</h1>
+        <div class="info">
+            <strong>Mode:</strong> <span id="mode">Click to add vertices</span> |
+            <strong>Vertices:</strong> <span id="vertexCount">0</span>
+        </div>
+        <div class="controls">
+            <button onclick="generatePredefinedPolygon('square')" title="Square">
+                <span class="btn-icon btn-icon--square" aria-hidden="true"></span>
+                <span>Square</span>
+            </button>
+            <button onclick="generatePredefinedPolygon('lShape')" title="L-Shape">
+                <span class="btn-icon btn-icon--l-shape" aria-hidden="true"></span>
+                <span>L-Shape</span>
+            </button>
+            <button onclick="generatePredefinedPolygon('triangle')" title="Triangle">
+                <span class="btn-icon btn-icon--triangle" aria-hidden="true"></span>
+                <span>Triangle</span>
+            </button>
+            <button onclick="generatePredefinedPolygon('pentagon')" title="Pentagon">
+                <span class="btn-icon btn-icon--pentagon" aria-hidden="true"></span>
+                <span>Pentagon</span>
+            </button>
+            <button onclick="generatePredefinedPolygon('hexagon')" title="Hexagon">
+                <span class="btn-icon btn-icon--hexagon" aria-hidden="true"></span>
+                <span>Hexagon</span>
+            </button>
+            <button onclick="clearPolygon()" class="clear" title="Clear">
+                <span class="btn-icon btn-icon--clear" aria-hidden="true"></span>
+                <span>Clear</span>
+            </button>
+            <span class="radio-group">
+                <label><input type="radio" name="mode" id="modeAdd" value="add" checked onchange="setMode('add')"> Add
+                    vertices</label>
+                <label><input type="radio" name="mode" id="modeDrag" value="drag" onchange="setMode('drag')"> Drag test
+                    point</label>
+            </span>
+        </div>
+        <canvas id="canvas" width="1000" height="600"></canvas>
+        <div class="instructions">
+            <h3>How to use</h3>
+            <ul>
+                <li><strong>Add a polygon:</strong> Select “Add vertices”, then click on the canvas to place each
+                    vertex. Add at least 3 points to form a polygon.</li>
+                <li><strong>Load a shape:</strong> Use the buttons (Square, L-Shape, Triangle, Pentagon, Hexagon) to
+                    load a predefined polygon.</li>
+                <li><strong>Move the test point:</strong> Select “Drag test point”, then click and drag the red point on
+                    the canvas.</li>
+                <li><strong>Clear:</strong> Use the Clear button to remove the polygon and start over.</li>
+            </ul>
+            <h3>What you see</h3>
+            <div class="legend">
+                <span class="legend-item"><span class="legend-dot red"></span> Test point <code>P</code>
+                    (draggable)</span>
+                <span class="legend-item"><span class="legend-dot green"></span> Closest point on/in polygon</span>
+                <span class="legend-item"><span class="legend-dot blue"></span> Polygon vertices</span>
+                <span class="legend-item"><span class="legend-dot gray"></span> Segment from <code>P</code> to closest
+                    point</span>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>

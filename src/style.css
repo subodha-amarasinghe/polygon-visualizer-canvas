@@ -1,0 +1,175 @@
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  margin-top: 0;
+  color: #333;
+}
+
+.controls {
+  margin-bottom: 15px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  background: green;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  background-color: currentColor;
+  mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  -webkit-mask-size: contain;
+}
+.btn-icon--square { mask-image: url('icons/square.svg'); -webkit-mask-image: url('icons/square.svg'); }
+.btn-icon--l-shape { mask-image: url('icons/l-shape.svg'); -webkit-mask-image: url('icons/l-shape.svg'); }
+.btn-icon--triangle { mask-image: url('icons/triangle.svg'); -webkit-mask-image: url('icons/triangle.svg'); }
+.btn-icon--pentagon { mask-image: url('icons/pentagon.svg'); -webkit-mask-image: url('icons/pentagon.svg'); }
+.btn-icon--hexagon { mask-image: url('icons/hexagon.svg'); -webkit-mask-image: url('icons/hexagon.svg'); }
+.btn-icon--clear { mask-image: url('icons/clear.svg'); -webkit-mask-image: url('icons/clear.svg'); }
+
+button:hover {
+  background: green;
+}
+
+button.clear {
+  background: red;
+}
+
+button.clear:hover {
+  background: red;
+}
+
+.info {
+  margin-bottom: 10px;
+  color: #666;
+  font-size: 14px;
+}
+
+canvas {
+  border: 2px solid #ddd;
+  border-radius: 4px;
+  cursor: crosshair;
+  display: block;
+}
+
+.instructions {
+  margin-top: 20px;
+  padding: 20px 24px;
+  background-color: #e3f2fd;
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #333;
+  max-width: 960px;
+}
+
+.instructions h3 {
+  margin: 0 0 12px 0;
+  font-size: 16px;
+  color: blue;
+}
+
+.instructions ul {
+  margin: 0 0 12px 0;
+  padding-left: 20px;
+}
+
+.instructions li {
+  margin-bottom: 6px;
+}
+
+.instructions .legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 24px;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(21, 101, 192, 0.2);
+}
+
+.instructions .legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.instructions .legend-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.instructions .legend-dot.red {
+  background: #f44336;
+  border: 2px solid #c62828;
+}
+
+.instructions .legend-dot.green {
+  background: #4CAF50;
+  border: 2px solid #2e7d32;
+}
+
+.instructions .legend-dot.blue {
+  background: #2196F3;
+}
+
+.instructions .legend-dot.gray {
+  background: repeating-linear-gradient(90deg, #999, #999 4px, transparent 4px, transparent 8px);
+  width: 24px;
+  height: 3px;
+  border-radius: 0;
+}
+
+.instructions code {
+  background: rgba(0, 0, 0, 0.06);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.radio-group {
+  display: inline-flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.radio-group label {
+  cursor: pointer;
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
